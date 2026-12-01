@@ -1,52 +1,6 @@
 {
- "updated": "2026-12-01 13:14",
+ "updated": "2026-12-02 07:56",
  "days": [
-  {
-   "date": "2026-12-01",
-   "weekday": 2,
-   "slots": [
-    {
-     "space": "space1",
-     "name": "空間 1・三玉宮",
-     "start": "19:10",
-     "end": "20:10",
-     "links": [
-      {
-       "label": "1–5 人",
-       "url": "https://tinybot.cc/lineup/product/%E7%A9%BA%E9%96%93-1/?date=2026-12-01&time=1910"
-      },
-      {
-       "label": "6–10 人",
-       "url": "https://tinybot.cc/lineup/product/%E7%A9%BA%E9%96%93-1-6-10%E4%BA%BA%E9%80%B2%E5%A0%B4%EF%BC%89/?date=2026-12-01&time=1910"
-      },
-      {
-       "label": "10–15 人",
-       "url": "https://tinybot.cc/lineup/product/%E7%A9%BA%E9%96%93-1-10-15%E4%BA%BA%E9%80%B2%E5%A0%B4%EF%BC%89/?date=2026-12-01&time=1910"
-      }
-     ]
-    },
-    {
-     "space": "space1",
-     "name": "空間 1・三玉宮",
-     "start": "20:20",
-     "end": "21:20",
-     "links": [
-      {
-       "label": "1–5 人",
-       "url": "https://tinybot.cc/lineup/product/%E7%A9%BA%E9%96%93-1/?date=2026-12-01&time=2020"
-      },
-      {
-       "label": "6–10 人",
-       "url": "https://tinybot.cc/lineup/product/%E7%A9%BA%E9%96%93-1-6-10%E4%BA%BA%E9%80%B2%E5%A0%B4%EF%BC%89/?date=2026-12-01&time=2020"
-      },
-      {
-       "label": "10–15 人",
-       "url": "https://tinybot.cc/lineup/product/%E7%A9%BA%E9%96%93-1-10-15%E4%BA%BA%E9%80%B2%E5%A0%B4%EF%BC%89/?date=2026-12-01&time=2020"
-      }
-     ]
-    }
-   ]
-  },
   {
    "date": "2026-12-02",
    "weekday": 3,
@@ -172,6 +126,52 @@
       {
        "label": "10–15 人",
        "url": "https://tinybot.cc/lineup/product/%E7%A9%BA%E9%96%93-1-10-15%E4%BA%BA%E9%80%B2%E5%A0%B4%EF%BC%89/?date=2026-12-07&time=2020"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "weekday": 2,
+   "slots": [
+    {
+     "space": "space1",
+     "name": "空間 1・三玉宮",
+     "start": "19:10",
+     "end": "20:10",
+     "links": [
+      {
+       "label": "1–5 人",
+       "url": "https://tinybot.cc/lineup/product/%E7%A9%BA%E9%96%93-1/?date=2026-12-08&time=1910"
+      },
+      {
+       "label": "6–10 人",
+       "url": "https://tinybot.cc/lineup/product/%E7%A9%BA%E9%96%93-1-6-10%E4%BA%BA%E9%80%B2%E5%A0%B4%EF%BC%89/?date=2026-12-08&time=1910"
+      },
+      {
+       "label": "10–15 人",
+       "url": "https://tinybot.cc/lineup/product/%E7%A9%BA%E9%96%93-1-10-15%E4%BA%BA%E9%80%B2%E5%A0%B4%EF%BC%89/?date=2026-12-08&time=1910"
+      }
+     ]
+    },
+    {
+     "space": "space1",
+     "name": "空間 1・三玉宮",
+     "start": "20:20",
+     "end": "21:20",
+     "links": [
+      {
+       "label": "1–5 人",
+       "url": "https://tinybot.cc/lineup/product/%E7%A9%BA%E9%96%93-1/?date=2026-12-08&time=2020"
+      },
+      {
+       "label": "6–10 人",
+       "url": "https://tinybot.cc/lineup/product/%E7%A9%BA%E9%96%93-1-6-10%E4%BA%BA%E9%80%B2%E5%A0%B4%EF%BC%89/?date=2026-12-08&time=2020"
+      },
+      {
+       "label": "10–15 人",
+       "url": "https://tinybot.cc/lineup/product/%E7%A9%BA%E9%96%93-1-10-15%E4%BA%BA%E9%80%B2%E5%A0%B4%EF%BC%89/?date=2026-12-08&time=2020"
       }
      ]
     }
