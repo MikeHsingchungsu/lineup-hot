@@ -5,7 +5,7 @@
 import { writeFileSync } from 'node:fs';
 
 const BASE = 'https://tinybot.cc/lineup';
-const DAYS_AHEAD = 7;
+const DAYS_AHEAD = 30;
 const WEEKDAYS = [0, 1, 2, 3, 4, 5, 6];
 const SLOT_MIN = 60;
 
