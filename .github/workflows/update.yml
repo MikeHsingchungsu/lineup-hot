@@ -1,40 +1,26 @@
-name: 更新熱門時段
+name: 部署網頁
 
+# 網頁有改動時自動部署；空檔資料改由 Apps Script 即時提供，不再需要排程
 on:
-  schedule:
-    - cron: '*/10 * * * *'
+  push:
+    branches: [main]
+    paths: ['docs/**']
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
   pages: write
   id-token: write
 
 concurrency:
-  group: hot-slots
-  cancel-in-progress: false
+  group: pages
+  cancel-in-progress: true
 
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 22
-      - name: 抓取時段
-        run: node scripts/fetch.mjs
-      - name: Commit 變動
-        run: |
-          git config user.name "hot-slots-bot"
-          git config user.email "bot@users.noreply.github.com"
-          if git diff --quiet -I '"updated"' -- docs/slots.json; then
-            echo "時段無變化"
-          else
-            git add docs/slots.json
-            git commit -m "更新熱門時段"
-            git push
-          fi
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:
